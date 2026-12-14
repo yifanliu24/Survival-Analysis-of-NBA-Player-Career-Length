@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T21:08:49.429187+00:00",
+  "_captured_run_id": "r_7be338c0bbd9456ea2e2ab5ea9b791c4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ROSTER has 14 observations and 10 variables.",
+    "NOTE: The data set WORK.OUT3 has 16 observations and 12 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
