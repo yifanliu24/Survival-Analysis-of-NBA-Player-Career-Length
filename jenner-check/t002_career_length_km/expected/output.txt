@@ -1,0 +1,124 @@
+                                                   The Jenner System               21:08 Monday, December 14, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.SEASONS_STATS1    Observations          72
+                         Member Type          DATA                   Variables             28
+                         Engine               PARQUET                Indexes               0
+                         Created              12/14/2026 21:08:44    Observation Length    232
+                         Last Modified        12/14/2026 21:08:44    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    105
+Filename            /tmp/work/r_3f384722cc7d4ab2be5ca9a04004367b/work/917f628e-d808-4995-8cd3-bfdf85c27042/seasons_stats
+                    1.parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704754
+Access Permission   rw-r--r--
+File Size (bytes)   21055
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                    #    Variable                        Type    Len
+
+                                    4    Age                             Num       8
+                                   26    Assists                         Num       8
+                                   12    DefensiveWinShares              Num       8
+                                   21    EffectiveFieldGoalPercentage    Num       8
+                                   16    FieldGoalAttempts               Num       8
+                                   17    FieldGoalPercentage             Num       8
+                                   15    FieldGoals                      Num       8
+                                   23    FreeThrowAttempts               Num       8
+                                   24    FreeThrowPercentage             Num       8
+                                   10    FreeThrowRate                   Num       8
+                                   22    FreeThrows                      Num       8
+                                    6    Games                           Num       8
+                                    7    GamesStarted                    Num       8
+                                    8    MinutesPlayed                   Num       8
+                                   11    OffensiveWinShares              Num       8
+                                   27    PersonalFouls                   Num       8
+                                    2    Player                          Char     24
+                                   28    Points                          Num       8
+                                    3    position                        Char      5
+                                    1    season                          Num       8
+                                    5    Team                            Char      3
+                                   25    TotalRebounds                   Num       8
+                                    9    TrueShootingPercentage          Num       8
+                                   13    WinShares                       Num       8
+                                   14    WinSharesPer48Min               Num       8
+                                   18    _2P                             Num       8
+                                   19    _2PA                            Num       8
+                                   20    _2P_Percentage                  Num       8
+
+
+                                                   The Jenner System               21:08 Monday, December 14, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                           Career_length    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                                       1           1        7.14             1         7.14
+                                       2           1        7.14             2        14.29
+                                       3           2       14.29             4        28.57
+                                       4           1        7.14             5        35.71
+                                       5           1        7.14             6        42.86
+                                       8           1        7.14             7        50.00
+                                       9           2       14.29             9        64.29
+                                      12           3       21.43            12        85.71
+                                      15           1        7.14            13        92.86
+                                      16           1        7.14            14       100.00
+
+                                                   The Jenner System               21:08 Monday, December 14, 2026     3
+
+                                                 The LIFETEST Procedure
+
+
+                                            Product-Limit Survival Estimates                                
+
+            Career_length            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+            -------------  --------  --------  --------  -----------------------  -------------  -----------
+                   0.0000              1.0000         0                        0              0           14
+                   1.0000              0.9286    0.0714                   0.0688              1           13
+                   2.0000              0.8571    0.1429                   0.0935              2           12
+                   3.0000                   .         .                        .              3           11
+                   3.0000              0.7143    0.2857                   0.1207              4           10
+                   4.0000              0.6429    0.3571                   0.1281              5            9
+                   5.0000              0.5714    0.4286                   0.1323              6            8
+                   8.0000              0.5000    0.5000                   0.1336              7            7
+                   9.0000                   .         .                        .              8            6
+                   9.0000              0.3571    0.6429                   0.1281              9            5
+                  12.0000                   .         .                        .             10            4
+                  12.0000                   .         .                        .             11            3
+                  12.0000              0.1429    0.8571                   0.0935             12            2
+                  15.0000              0.0714    0.9286                   0.0688             13            1
+                  16.0000              0.0000    1.0000                        .             14            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         12.0000  LOGLOG            8.0000            .
+                                    50          8.5000  LOGLOG            3.0000      12.0000
+                                    25          3.0000  LOGLOG            1.0000       8.0000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  7.9286          1.3320
+
+                                Summary of the Number of Censored and Uncensored Values
+
+                                   Total    Failed  Censored  Percent Censored
+                                --------  --------  --------  ----------------
+                                      14        14         0              0.00
+

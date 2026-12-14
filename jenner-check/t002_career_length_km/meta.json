@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_career_length_km",
+  "source_file": "nba_career_length.sas",
+  "source_blob_sha": "02cc7fc640f6993feb508851c829b982d1cdf8d5",
+  "source_commit": "8c23b817ca3f029e23ed253ff92cf0887c7f69b7",
+  "notes": "Same cleaning and merge, then PROC FREQ on Career_length and PROC LIFETEST of career_length*censor(0). Sample rows built in autoexec.sas; script code unchanged. Source line ranges: 41,192 226,236."
+}

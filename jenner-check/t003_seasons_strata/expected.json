@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T21:08:47.286633+00:00",
+  "_captured_run_id": "r_cae9eeb086834fd38b26c265ce76f2d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ROSTER has 14 observations and 10 variables.",
+    "NOTE: The data set WORK.PLAYER_CAREER_LENGTH has 14 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

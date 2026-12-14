@@ -1,0 +1,457 @@
+                                                   The Jenner System               21:08 Monday, December 14, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.SEASONS_STATS1    Observations          72
+                         Member Type          DATA                   Variables             28
+                         Engine               PARQUET                Indexes               0
+                         Created              12/14/2026 21:08:47    Observation Length    232
+                         Last Modified        12/14/2026 21:08:47    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    105
+Filename            /tmp/work/r_7be338c0bbd9456ea2e2ab5ea9b791c4/work/a761dfa0-e186-4599-a34e-e30f0b354691/seasons_stats
+                    1.parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704754
+Access Permission   rw-r--r--
+File Size (bytes)   21055
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                    #    Variable                        Type    Len
+
+                                    4    Age                             Num       8
+                                   26    Assists                         Num       8
+                                   12    DefensiveWinShares              Num       8
+                                   21    EffectiveFieldGoalPercentage    Num       8
+                                   16    FieldGoalAttempts               Num       8
+                                   17    FieldGoalPercentage             Num       8
+                                   15    FieldGoals                      Num       8
+                                   23    FreeThrowAttempts               Num       8
+                                   24    FreeThrowPercentage             Num       8
+                                   10    FreeThrowRate                   Num       8
+                                   22    FreeThrows                      Num       8
+                                    6    Games                           Num       8
+                                    7    GamesStarted                    Num       8
+                                    8    MinutesPlayed                   Num       8
+                                   11    OffensiveWinShares              Num       8
+                                   27    PersonalFouls                   Num       8
+                                    2    Player                          Char     24
+                                   28    Points                          Num       8
+                                    3    position                        Char      5
+                                    1    season                          Num       8
+                                    5    Team                            Char      3
+                                   25    TotalRebounds                   Num       8
+                                    9    TrueShootingPercentage          Num       8
+                                   13    WinShares                       Num       8
+                                   14    WinSharesPer48Min               Num       8
+                                   18    _2P                             Num       8
+                                   19    _2PA                            Num       8
+                                   20    _2P_Percentage                  Num       8
+
+
+                                                   The Jenner System               21:08 Monday, December 14, 2026     2
+
+                                                 The LIFETEST Procedure
+
+
+                                           Product-Limit Survival Estimates                              
+
+               seasons            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0           14
+               2.00000              0.9286    0.0714                   0.0688              1           13
+               3.00000              0.8571    0.1429                   0.0935              2           12
+               4.00000                   .         .                        .              3           11
+               4.00000              0.7143    0.2857                   0.1207              4           10
+               5.00000              0.6429    0.3571                   0.1281              5            9
+               6.00000                   .         .                        .              6            8
+               6.00000                   .         .                        .              7            7
+               6.00000                   .         .                        .              8            6
+               6.00000                   .         .                        .              9            5
+               6.00000                   .         .                        .             10            4
+               6.00000                   .         .                        .             11            3
+               6.00000                   .         .                        .             12            2
+               6.00000                   .         .                        .             13            1
+               6.00000              0.0000    1.0000                        .             14            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG                 .            .
+                                    50         6.00000  LOGLOG           4.00000            .
+                                    25         4.00000  LOGLOG           2.00000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 5.14286         0.36097
+
+                                Summary of the Number of Censored and Uncensored Values
+
+                                   Total    Failed  Censored  Percent Censored
+                                --------  --------  --------  ----------------
+                                      14        14         0              0.00
+
+
+                                                   The Jenner System               21:08 Monday, December 14, 2026     3
+
+                                                 The LIFETEST Procedure
+
+
+                                            Product-Limit Survival Estimates                                
+
+            Career_length            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+            -------------  --------  --------  --------  -----------------------  -------------  -----------
+                   0.0000              1.0000         0                        0              0           14
+                   1.0000              0.9286    0.0714                   0.0688              1           13
+                   2.0000              0.8571    0.1429                   0.0935              2           12
+                   3.0000                   .         .                        .              3           11
+                   3.0000              0.7143    0.2857                   0.1207              4           10
+                   4.0000              0.6429    0.3571                   0.1281              5            9
+                   5.0000              0.5714    0.4286                   0.1323              6            8
+                   8.0000              0.5000    0.5000                   0.1336              7            7
+                   9.0000                   .         .                        .              8            6
+                   9.0000              0.3571    0.6429                   0.1281              9            5
+                  12.0000                   .         .                        .             10            4
+                  12.0000                   .         .                        .             11            3
+                  12.0000              0.1429    0.8571                   0.0935             12            2
+                  15.0000              0.0714    0.9286                   0.0688             13            1
+                  16.0000              0.0000    1.0000                        .             14            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         12.0000  LOGLOG            8.0000            .
+                                    50          8.5000  LOGLOG            3.0000      12.0000
+                                    25          3.0000  LOGLOG            1.0000       8.0000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  7.9286          1.3320
+
+                                Summary of the Number of Censored and Uncensored Values
+
+                                   Total    Failed  Censored  Percent Censored
+                                --------  --------  --------  ----------------
+                                      14        14         0              0.00
+
+
+                                                   The Jenner System               21:08 Monday, December 14, 2026     4
+
+                                                 The LIFETEST Procedure
+
+
+                                             Stratum 1: bmi_recode = Normal
+
+
+                                           Product-Limit Survival Estimates                              
+
+               seasons            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0           11
+               2.00000              0.9091    0.0909                   0.0867              1           10
+               3.00000              0.8182    0.1818                   0.1163              2            9
+               4.00000                   .         .                        .              3            8
+               4.00000              0.6364    0.3636                   0.1450              4            7
+               5.00000              0.5455    0.4545                   0.1501              5            6
+               6.00000                   .         .                        .              6            5
+               6.00000                   .         .                        .              7            4
+               6.00000                   .         .                        .              8            3
+               6.00000                   .         .                        .              9            2
+               6.00000                   .         .                        .             10            1
+               6.00000              0.0000    1.0000                        .             11            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG           5.00000            .
+                                    50         6.00000  LOGLOG           3.00000            .
+                                    25         4.00000  LOGLOG           2.00000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 4.90909         0.43598
+
+                                           Stratum 2: bmi_recode = Overweight
+
+
+                                           Product-Limit Survival Estimates                              
+
+               seasons            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            3
+               6.00000                   .         .                        .              1            2
+               6.00000                   .         .                        .              2            1
+               6.00000              0.0000    1.0000                        .              3            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG                 .            .
+                                    50         6.00000  LOGLOG                 .            .
+                                    25         6.00000  LOGLOG                 .            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 6.00000         0.00000
+
+                                Summary of the Number of Censored and Uncensored Values       
+
+                           Stratum  bmi_recode     Total    Failed  Censored  Percent Censored
+                          --------  ----------  --------  --------  --------  ----------------
+                                 1  Normal            11        11         0              0.00
+                                 2  Overweight         3         3         0              0.00
+                             Total                    14        14         0              0.00
+
+                                                    Rank Statistics        
+
+                                             bmi_recode  Log-Rank  Wilcoxon
+                                             ----------  --------  --------
+                                             Normal        1.2451   15.0000
+                                             Overweight   -1.2451  -15.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     bmi_recode    Normal  Overweight
+                                     ----------  --------  ----------
+                                     Normal        0.8968     -0.8968
+                                     Overweight   -0.8968      0.8968
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     bmi_recode     Normal  Overweight
+                                     ----------  ---------  ----------
+                                     Normal       133.0909   -133.0909
+                                     Overweight  -133.0909    133.0909
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       1.7286         1           0.1886
+                                    Wilcoxon       1.6906         1           0.1935
+                                    -2Log(LR)      0.0985         1           0.7536
+
+
+                                              Kaplan-Meier Curve --overall         21:08 Monday, December 14, 2026     5
+
+                                                 The LIFETEST Procedure
+
+
+                                                Stratum 1: position = C
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            2
+ 6.00000                   .         .                        .                  .                       .              1            1
+ 6.00000              0.0000    1.0000                        .             1.0000                  0.7071              2            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG                 .            .
+                                    50         6.00000  LOGLOG                 .            .
+                                    25         6.00000  LOGLOG                 .            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 6.00000         0.00000
+
+                                               Stratum 2: position = C-F
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            1
+ 5.00000              0.0000    1.0000                        .             1.0000                  1.0000              1            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         5.00000  LOGLOG                 .            .
+                                    50         5.00000  LOGLOG                 .            .
+                                    25         5.00000  LOGLOG                 .            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 5.00000               .
+
+                                                Stratum 3: position = F
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            3
+ 6.00000                   .         .                        .                  .                       .              1            2
+ 6.00000                   .         .                        .                  .                       .              2            1
+ 6.00000              0.0000    1.0000                        .             1.0000                  0.5774              3            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG                 .            .
+                                    50         6.00000  LOGLOG                 .            .
+                                    25         6.00000  LOGLOG                 .            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 6.00000         0.00000
+
+                                               Stratum 4: position = F-C
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            2
+ 4.00000              0.5000    0.5000                   0.3536             0.5000                  0.5000              1            1
+ 6.00000              0.0000    1.0000                        .             1.5000                  1.1180              2            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG           4.00000            .
+                                    50         5.00000  LOGLOG           4.00000            .
+                                    25         4.00000  LOGLOG           4.00000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 5.00000         1.00000
+
+                                                Stratum 5: position = G
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            4
+ 3.00000              0.7500    0.2500                   0.2165             0.2500                  0.2500              1            3
+ 4.00000              0.5000    0.5000                   0.2500             0.5833                  0.4167              2            2
+ 6.00000                   .         .                        .                  .                       .              3            1
+ 6.00000              0.0000    1.0000                        .             1.5833                  0.8207              4            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG           3.00000            .
+                                    50         5.00000  LOGLOG           3.00000            .
+                                    25         3.50000  LOGLOG           3.00000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 4.75000         0.75000
+
+                                               Stratum 6: position = G-F
+
+
+                                                   Product-Limit Survival Estimates                                                   
+
+ seasons            Survival   Failure  Survival Standard Error  Cumulative Hazard  Cum Haz Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -----------------  ----------------------  -------------  -----------
+ 0.00000              1.0000         0                        0                  0                       0              0            2
+ 2.00000              0.5000    0.5000                   0.3536             0.5000                  0.5000              1            1
+ 6.00000              0.0000    1.0000                        .             1.5000                  1.1180              2            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         6.00000  LOGLOG           2.00000            .
+                                    50         4.00000  LOGLOG           2.00000            .
+                                    25         2.00000  LOGLOG           2.00000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 4.00000         2.00000
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  position     Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  C                2         2         0              0.00
+                                  2  C-F              1         1         0              0.00
+                                  3  F                3         3         0              0.00
+                                  4  F-C              2         2         0              0.00
+                                  5  G                4         4         0              0.00
+                                  6  G-F              2         2         0              0.00
+                              Total                  14        14         0              0.00
+
+                                                    Rank Statistics       
+
+                                              position  Log-Rank  Wilcoxon
+                                              --------  --------  --------
+                                              C          -0.8300  -10.0000
+                                              C-F         0.5850    5.0000
+                                              F          -1.2451  -15.0000
+                                              F-C         0.2700    3.0000
+                                              G           0.7066    9.0000
+                                              G-F         0.5136    8.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics            
+
+                          position         C       C-F         F       F-C         G       G-F
+                          --------  --------  --------  --------  --------  --------  --------
+                          C           0.6652   -0.0673   -0.2019   -0.1146   -0.2039   -0.0775
+                          C-F        -0.0673    0.3662   -0.1009   -0.0573   -0.1020   -0.0387
+                          F          -0.2019   -0.1009    0.8968   -0.1719   -0.3059   -0.1162
+                          F-C        -0.1146   -0.0573   -0.1719    0.5952   -0.1839   -0.0675
+                          G          -0.2039   -0.1020   -0.3059   -0.1839    0.9180   -0.1224
+                          G-F        -0.0775   -0.0387   -0.1162   -0.0675   -0.1224    0.4223
+
+                                     Covariance Matrix for the Wilcoxon Statistics            
+
+                          position         C       C-F         F       F-C         G       G-F
+                          --------  --------  --------  --------  --------  --------  --------
+                          C          98.3636   -9.6364  -28.9091  -17.2727  -30.9091  -11.6364
+                          C-F        -9.6364   54.0000  -14.4545   -8.6364  -15.4545   -5.8182
+                          F         -28.9091  -14.4545  133.0909  -25.9091  -46.3636  -17.4545
+                          F-C       -17.2727   -8.6364  -25.9091   91.3636  -28.9091  -10.6364
+                          G         -30.9091  -15.4545  -46.3636  -28.9091  141.0909  -19.4545
+                          G-F       -11.6364   -5.8182  -17.4545  -10.6364  -19.4545   65.0000
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       4.0988         5           0.5353
+                                    Wilcoxon       3.9608         5           0.5551
+                                    -2Log(LR)      0.2685         5           0.9982
+
